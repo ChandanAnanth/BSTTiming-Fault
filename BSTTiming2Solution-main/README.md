@@ -1,0 +1,1 @@
+This repo has two solutions out of which one solution is faulty and is expected to fail. This tests the scenario when a solution in a repo fails and we do not mark the entire repo as failed. The ideal behaviour should be to move ahead to transfom other solution.
